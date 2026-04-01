@@ -1,0 +1,73 @@
+*{
+    margin-top: 10px;
+    padding: 0px;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 30px;
+    background-color: rgb(19, 31, 69);
+    color: rgba(255, 255, 255, 0.671);
+}
+
+.game{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 65px;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+img{
+    height: 220px;
+    width: 220px;
+    border-radius: 125px;
+    border: none;
+}
+
+.scores{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 95px;
+}
+
+.users{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+        
+}
+
+.comp{
+    margin-left: 50px;
+}
+
+.user{
+    margin-left: 40px;
+}
+
+.final-msg{
+    text-align: center;
+    font-size: 30px;
+    background-color: rgb(70, 70, 225);
+    padding: 15px;
+    border-radius: 25px;
+}
+
+/* .hide{
+     display: none; 
+} */
+
+.new-game{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(127, 255, 212, 0.66);
+    font-size: 25px;
+    display: block;
+    margin: 0 auto;
+    color: rgb(231, 103, 29);
+}
